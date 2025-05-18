@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin:0;
+    padding: 0;
+box-sizing: border-box;
+overflow-x: hidden;
+font-family: roboto,arial,sans-serif;
+}
+.container{
+    width: 100vw;
+    height:100vh;
+
+}
+.navbar{
+    background-color: black;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 13px 15px;
+position:sticky;
+top: 0;
+}
+.leftNav{
+    display: flex;
+    gap: 20px;
+}
+.leftNav img:nth-child(2){
+    width: 90px;
+}
+.centerNav{
+    width: 60%;
+    display: flex;
+    justify-content: center;
+}
+.centerNav>input{
+    font-size:17px ;
+    border: none;
+    width: 50%;
+    padding: 5px 15px; 
+    background-color: black;
+    border: 1px solid #303030;
+border-bottom-left-radius: 20px;
+border-top-left-radius:20px;
+}
+.centerNav img:nth-child(2){
+    padding: 3px 10px;
+    background-color: #222;
+    border-top-right-radius:20px ;
+     border-bottom-right-radius: 20px;
+}.centerNav img:nth-child(3){
+ margin-left: 10px;
+
+}
+.rightNav{
+    display: flex;
+    gap: 20px;
+}
+.rightNav img:nth-child(3){
+    width: 30px;
+    border-radius: 50px;
+}
+.ytpremium{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:50px;
+  height: 61%;
+  font-family:Roboto,Ariel,sans-serif;
+  /* here roboto nhi chala toh next chaleha */
+  
+}
+.ytdescription>h2{
+    text-align: center;
+    font-family: Roboto,Arial;
+    font-weight:700;
+    font-size:32px;
+    line-height: 40px;
+}
+.ytpremiumdetails{
+    display: flex;
+    flex-direction: column;
+  align-items: center;
+    gap: 20px;
+    text-align: center;
+}
+.ytpremiumdetails>button{
+    padding: 10px 15px;
+    border-radius: 20px;
+    width:39%;
+    border: none;
+    font-weight: 600;
+    background-color: rgb(45, 121, 244);
+}
+.ytpremiumdetails p:nth-child(2){
+font-size: 25px;
+font-weight: 500;
+}
+.annual{
+    color:#76c4ff;
+}
+.ytpremiumdetails p:nth-child(3){
+color: #3ebaff;
+
+}
+.features{
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height:39%;
+    text-align: center;
+   gap: 20px;
+}
+.features div:nth-child(1),.features div:nth-child(2),.features div:nth-child(3){
+    width: 18%;
+    height:75%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.features div:nth-child(1) >p,.features div:nth-child(2) >p,.features div:nth-child(3) >p{
+color: rgba(226, 220, 220, 0.711);
+}
+.bg1{background-image: url(./images5/bg1.jpeg);
+height: 55%;
+background-size: cover;
+}
+.bg1>div>h2{font-size:2.4em;
+    font-weight:500;
+    color:white;
+}
+.bg1>div{display: flex;
+flex-direction: column;
+gap: 30px;
+padding:170px 0 0 950px;  /* top butom right left*/
+
+}
+.bg1>div>p{ color: rgba(255, 255, 255, 0.554);
+font-size: 20px;
+line-height: 30px;
+font-weight: 600;}
+
+.bg2{background-image: url(./images5/bg2.jpeg);
+height: 55%;
+background-size:cover;
+overflow: hidden;
+}
+.bg2>div>h2{font-size:2.4em;
+    font-weight:500;
+    color:white;
+}
+.bg2>div{display: flex;
+flex-direction: column;
+gap: 30px;
+padding:160px 0 0 450px;  /* top butom right left*/
+
+}
+.bg2>div>p{ color: rgba(255, 255, 255, 0.554);
+font-size: 20px;
+line-height: 30px;
+font-weight: 600;}
+
+.bg3{background-image: url(./images5/bg3.jpeg);
+height: 55%;
+background-size: cover;
+}
+.bg3>div>h2{font-size:2.4em;
+    font-weight:500;
+    color:white;
+}
+.bg3>div{display: flex;
+flex-direction: column;
+gap: 30px;
+padding:170px 0 0 850px;  /* top butom right left*/
+
+}
+.bg3>div>p{ color: rgba(255, 255, 255, 0.554);
+font-size: 20px;
+line-height: 30px;
+font-weight: 600;}
+
+.bg4{background-image: url(./images5/bg4.jpeg);
+height: 55%;
+background-size: cover;
+}
+.bg4>div>h2{font-size:2.4em;
+    font-weight:500;
+    color:white;
+}
+.bg4>div{display: flex;
+flex-direction: column;
+gap: 30px;
+padding:170px 0 0 450px;  /* top butom right left*/
+
+}
+.bg4>div>p{ color: rgba(255, 255, 255, 0.554);
+font-size: 20px;
+line-height: 30px;
+font-weight: 600;}
+
+
+
+
+
